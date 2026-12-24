@@ -2,7 +2,7 @@
 
 Tracks daily prices of **Aluminium** and **PVC**, stores them in SQL Server and shows them in a Tableau dashboard with an Excel download.
 
-**Dashboard:** [Tableau Public](https://public.tableau.com/app/profile/mba.017/viz/akfa_dashboard/CommodityPriceTracker) (sample data; real prices are collected by the script into SQL Server)
+**Dashboard:** [Tableau Public](https://public.tableau.com/app/profile/mba.017/viz/akfa_dashboard/CommodityPriceTracker) (snapshot of 24 Dec 2026, source: OilPriceAPI)
 
 ## How it works
 
