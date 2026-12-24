@@ -1,0 +1,4 @@
+pymssql
+requests
+python-dotenv
+openpyxl
